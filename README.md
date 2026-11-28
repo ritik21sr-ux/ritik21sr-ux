@@ -21,6 +21,19 @@ Independent work on synthetic or public data. None of it is client or employer w
 | [RITIK-Financial-Analytics](https://github.com/ritik21sr-ux/RITIK-Financial-Analytics) | FP&A performance analysis (BvA), 13-week cash flow scenarios, AP controls, capital budgeting and more | Excel, Python, SQL, Power BI / DAX |
 | [Retail Finance Analytics Portfolio](https://github.com/ritik21sr-ux/retail-finance-analytics-portfolio) | How do revenue quality and contribution vary by channel, region and product? | Excel, SQL, Python, Power BI / DAX |
 
+## Projects by skill
+
+Click any link to open the exact file.
+
+| Skill | Where to see it |
+| --- | --- |
+| **Excel** (formula models, scenarios, reconciliations) | [QSR benchmark model](https://github.com/ritik21sr-ux/india-qsr-financial-benchmark/blob/main/excel/India_QSR_Benchmark.xlsx) · [Amazon FY2026 estimate](https://github.com/ritik21sr-ux/amazon-segment-profitability/blob/main/excel/Amazon_Segment_Profitability.xlsx) · [Swiggy breakeven model](https://github.com/ritik21sr-ux/food-delivery-unit-economics/blob/main/excel/Food_Delivery_Unit_Economics.xlsx) · [Month-end close workbook](https://github.com/ritik21sr-ux/month-end-close-gst-recon/blob/main/excel/Month_End_Close_Oct2026.xlsx) · [13-week cash forecast](https://github.com/ritik21sr-ux/RITIK-Financial-Analytics/blob/main/projects/03-thirteen-week-cash-forecast/workbooks/13_week_cash_forecast.xlsx) |
+| **SQL** (window functions, joins, controls) | [QSR benchmark queries](https://github.com/ritik21sr-ux/india-qsr-financial-benchmark/blob/main/sql/benchmark.sql) · [Amazon segment queries](https://github.com/ritik21sr-ux/amazon-segment-profitability/blob/main/sql/analysis.sql) · [Zomato vs Swiggy queries](https://github.com/ritik21sr-ux/food-delivery-unit-economics/blob/main/sql/analysis.sql) · [Month-end control queries](https://github.com/ritik21sr-ux/month-end-close-gst-recon/blob/main/sql/controls.sql) · [BvA variance queries](https://github.com/ritik21sr-ux/RITIK-Financial-Analytics/blob/main/projects/01-fpna-department-review/sql/variance_analysis.sql) |
+| **Python** (pandas, automation, charts) | [QSR build script](https://github.com/ritik21sr-ux/india-qsr-financial-benchmark/blob/main/python/build.py) · [Amazon build script](https://github.com/ritik21sr-ux/amazon-segment-profitability/blob/main/python/build.py) · [Month-end close automation](https://github.com/ritik21sr-ux/month-end-close-gst-recon/blob/main/python/build.py) · [13-week cash forecast script](https://github.com/ritik21sr-ux/RITIK-Financial-Analytics/blob/main/projects/03-thirteen-week-cash-forecast/scripts/run_cash_forecast.py) |
+| **Power BI / DAX** (star schema, measures) | [QSR DAX measures](https://github.com/ritik21sr-ux/india-qsr-financial-benchmark/blob/main/powerbi/measures.dax) · [FP&A review DAX](https://github.com/ritik21sr-ux/RITIK-Financial-Analytics/blob/main/projects/01-fpna-department-review/powerbi/measures.dax) · [Retail finance Power BI model](https://github.com/ritik21sr-ux/retail-finance-analytics-portfolio/tree/main/powerbi) |
+| **Accounting** (GST, TDS, reconciliation) | [Bank rec, GSTR-2B ITC match, accruals, trial balance](https://github.com/ritik21sr-ux/month-end-close-gst-recon) · [QuickBooks journal import](https://github.com/ritik21sr-ux/month-end-close-gst-recon/blob/main/quickbooks/adjusting_journals_quickbooks_import.csv) |
+| **Company analysis** (public data) | [Domino's, KFC, McDonald's, Burger King](https://github.com/ritik21sr-ux/india-qsr-financial-benchmark) · [Amazon](https://github.com/ritik21sr-ux/amazon-segment-profitability) · [Zomato, Swiggy](https://github.com/ritik21sr-ux/food-delivery-unit-economics) |
+
 ## Skills
 
 | Area | Skills |
