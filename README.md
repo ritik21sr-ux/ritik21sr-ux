@@ -1,25 +1,16 @@
 # Hi, I'm Ritik Srivastava
 
-**Financial Analyst | FP&A | Financial Reporting**
+**Financial Analyst | FP&A | Power BI | Excel Automation**
 
-MBA Finance professional with 2.5+ years across accounting, financial reporting and FP&A support. I work on budget vs actual analysis, expense forecasting, MIS reporting and reconciliations, and I use Excel, Power Query, Power BI and SQL to make recurring reporting faster and cleaner.
+MBA Finance professional with 2+ years in FP&A support, financial reporting and accounting operations. Experienced in budget vs actual (BvA) variance analysis, monthly MIS, general ledger and balance sheet reconciliation, and month-end close. I build Power BI dashboards with DAX and automate recurring reporting using Excel, Power Query and Python, and I am currently deepening SQL and FP&A modelling.
 
-- Open to: Financial Analyst, FP&A Analyst, Finance Data Analyst, R2R roles
-- Locations: Bengaluru, Hyderabad, Pune, Delhi NCR, Mumbai, Indore, or remote
-- Availability: immediate joiner
-
-## What I work with
-
-| Area | Skills |
-| --- | --- |
-| FP&A | Budgeting and forecasting support, budget vs actual, variance commentary, KPI and MIS reporting, financial modelling |
-| Accounting | Record to Report, GL and balance sheet reconciliation, month-end close support, accounts payable, GST/TDS support |
-| Tools | Advanced Excel (XLOOKUP, INDEX-MATCH, PivotTables), VBA, Power Query, Power BI (DAX), TallyPrime |
-| Data | SQL, Python (pandas) for reporting automation |
-
-**Portfolio website: [ritik21sr-ux.github.io](https://ritik21sr-ux.github.io)** (all projects, charts and Excel downloads on one page)
+- **Availability:** immediate (within 7 days)
+- **Open to:** remote, hybrid and relocation across India
+- **Portfolio website: [ritik21sr-ux.github.io](https://ritik21sr-ux.github.io)** (all projects, charts and Excel downloads on one page)
 
 ## Projects
+
+Independent work on synthetic or public data. None of it is client or employer work.
 
 | Project | Business question | Tools |
 | --- | --- | --- |
@@ -27,22 +18,33 @@ MBA Finance professional with 2.5+ years across accounting, financial reporting 
 | [Amazon Segment Profitability](https://github.com/ritik21sr-ux/amazon-segment-profitability) | Where does Amazon's profit come from, and what is AI capex doing to its cash? | Excel estimate model, SQL, Python |
 | [Zomato vs Swiggy Unit Economics](https://github.com/ritik21sr-ux/food-delivery-unit-economics) | Which delivery business pays for itself, and when could Swiggy break even? | Excel breakeven model, SQL window functions, Python |
 | [Month-End Close and GST Reconciliation](https://github.com/ritik21sr-ux/month-end-close-gst-recon) | Full October close: bank rec, GSTR-2B ITC match, ageing, accruals, trial balance | Excel, SQL controls, Python, QuickBooks import |
+| [RITIK-Financial-Analytics](https://github.com/ritik21sr-ux/RITIK-Financial-Analytics) | FP&A performance analysis (BvA), 13-week cash flow scenarios, AP controls, capital budgeting and more | Excel, Python, SQL, Power BI / DAX |
 | [Retail Finance Analytics Portfolio](https://github.com/ritik21sr-ux/retail-finance-analytics-portfolio) | How do revenue quality and contribution vary by channel, region and product? | Excel, SQL, Python, Power BI / DAX |
-| [RITIK-Financial-Analytics](https://github.com/ritik21sr-ux/RITIK-Financial-Analytics) | Ongoing FP&A practice: Excel automation, Power BI, SQL, Python | Mixed |
 
-Company analyses use public financial data and are independent work, not investment advice. The month-end close and retail datasets are synthetic and labelled as such.
+## Skills
+
+| Area | Skills |
+| --- | --- |
+| FP&A | Budgeting, BvA variance analysis, rolling forecasts, expense forecasting, KPI reporting, MIS packs |
+| Analytics and tools | Advanced Excel (XLOOKUP, INDEX-MATCH, PivotTables), Power Query, Power BI (DAX), TallyPrime |
+| Accounting and close | General ledger, balance sheet reconciliation, vendor ledger reconciliation, accounts payable, month-end close, GST, TDS |
+| Developing | SQL (intermediate, progressing to advanced), Python (pandas, reporting automation), SAP FI (basics) |
 
 ## Experience
 
-- **Freelance Accountant & FP&A Professional** (Dec 2025 - Aug 2026): bookkeeping, reconciliations, Power BI dashboards and Excel models for clients
-- **Accountant & FP&A Analyst, Vijay Associates** (Oct 2024 - Dec 2025): Power BI dashboards for revenue trends and revenue leakage, expense forecasting support with Python
-- **Accountant, Spring Ling** (Jan 2024 - Sep 2024): weekly budget variance analysis, MIS reports, Excel and VBA reporting models
+- **Financial Analyst, Vijay Associates** (Oct 2024 - Aug 2026): Power BI dashboards with DAX for revenue and cost drivers; monthly expense forecasting automated with Python (pandas); payment-gateway settlement reconciliation against billing data; GL and balance sheet reconciliations within month-end close timelines.
+- **Financial and Accounting Analyst, Spring Ling** (Jan 2024 - Sep 2024): weekly budget vs actual variance analysis; Excel reporting models (XLOOKUP, INDEX-MATCH, PivotTables); monthly MIS packs, executive presentations and vendor reconciliations.
+- **Career Development and Upskilling, self-directed** (Sep 2026 - present): SQL, Python (pandas), Power BI (DAX), FP&A modelling and SAP FI basics, each practised in a hands-on finance project.
 
-## Currently learning
+## Education and certifications
 
-SAP S/4HANA FICO basics, Power Automate for finance workflows, and AI tools for FP&A commentary.
+- MBA, Finance, Jodhpur National University (2023), CGPA 7.38
+- B.Com, Accounting and Finance, Umeschandra College (2021), CGPA 7.21
+- 30-Day Data Analytics MasterClass, NoviTech R&D (Sep 2026)
+- Mastering Income Tax, Accounts Expert Training Services (Jan 2026)
+- Microsoft Office, Power BI, Tally and Excel certificates, Accounts Expert Training Services (2025)
 
 ## Contact
 
-- LinkedIn: [ritik-srivastava-6a070935a](https://www.linkedin.com/in/ritik-srivastava-6a070935a)
+- LinkedIn: [ritik-srivastava-1b79903a4](https://www.linkedin.com/in/ritik-srivastava-1b79903a4)
 - Email: ritik21sr@gmail.com
