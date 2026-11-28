@@ -17,23 +17,19 @@ MBA Finance professional with 2.5+ years across accounting, financial reporting 
 | Tools | Advanced Excel (XLOOKUP, INDEX-MATCH, PivotTables), VBA, Power Query, Power BI (DAX), TallyPrime |
 | Data | SQL, Python (pandas) for reporting automation |
 
-## Featured project
+**Portfolio website: [ritik21sr-ux.github.io](https://ritik21sr-ux.github.io)** (all projects, charts and Excel downloads on one page)
 
-### [Retail Finance Analytics Portfolio](https://github.com/ritik21sr-ux/retail-finance-analytics-portfolio)
+## Projects
 
-An end-to-end finance analytics case study on 3,000 synthetic order lines over 24 months:
+| Project | Business question | Tools |
+| --- | --- | --- |
+| [India QSR Financial Benchmark](https://github.com/ritik21sr-ux/india-qsr-financial-benchmark) | Domino's vs KFC vs McDonald's vs Burger King India: why do so few make a profit? | Excel scenario model, SQL, Python, Power BI / DAX |
+| [Zomato vs Swiggy Unit Economics](https://github.com/ritik21sr-ux/food-delivery-unit-economics) | Which delivery business pays for itself, and when could Swiggy break even? | Excel breakeven model, SQL window functions, Python |
+| [Month-End Close and GST Reconciliation](https://github.com/ritik21sr-ux/month-end-close-gst-recon) | Full October close: bank rec, GSTR-2B ITC match, ageing, accruals, trial balance | Excel, SQL controls, Python, QuickBooks import |
+| [Retail Finance Analytics Portfolio](https://github.com/ritik21sr-ux/retail-finance-analytics-portfolio) | How do revenue quality and contribution vary by channel, region and product? | Excel, SQL, Python, Power BI / DAX |
+| [RITIK-Financial-Analytics](https://github.com/ritik21sr-ux/RITIK-Financial-Analytics) | Ongoing FP&A practice: Excel automation, Power BI, SQL, Python | Mixed |
 
-- **Excel:** monthly P&L and budget vs actual by region
-- **SQL:** channel and product profitability, Pareto ranking, customer cohorts, data-quality checks
-- **Python:** validation pipeline and monthly, regional and cohort outputs
-- **Power BI:** star schema and DAX measure library
-- **Finance cases:** working capital and cash conversion scenarios
-
-All data is generated for demonstration and is clearly labelled as synthetic.
-
-### [RITIK-Financial-Analytics](https://github.com/ritik21sr-ux/RITIK-Financial-Analytics)
-
-An evolving FP&A practice repo: Excel automation, Power BI, SQL, Python and finance automation.
+Company analyses use public financial data and are independent work, not investment advice. The month-end close and retail datasets are synthetic and labelled as such.
 
 ## Experience
 
