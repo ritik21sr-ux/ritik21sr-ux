@@ -24,6 +24,7 @@ MBA Finance professional with 2.5+ years across accounting, financial reporting 
 | Project | Business question | Tools |
 | --- | --- | --- |
 | [India QSR Financial Benchmark](https://github.com/ritik21sr-ux/india-qsr-financial-benchmark) | Domino's vs KFC vs McDonald's vs Burger King India: why do so few make a profit? | Excel scenario model, SQL, Python, Power BI / DAX |
+| [Amazon Segment Profitability](https://github.com/ritik21sr-ux/amazon-segment-profitability) | Where does Amazon's profit come from, and what is AI capex doing to its cash? | Excel estimate model, SQL, Python |
 | [Zomato vs Swiggy Unit Economics](https://github.com/ritik21sr-ux/food-delivery-unit-economics) | Which delivery business pays for itself, and when could Swiggy break even? | Excel breakeven model, SQL window functions, Python |
 | [Month-End Close and GST Reconciliation](https://github.com/ritik21sr-ux/month-end-close-gst-recon) | Full October close: bank rec, GSTR-2B ITC match, ageing, accruals, trial balance | Excel, SQL controls, Python, QuickBooks import |
 | [Retail Finance Analytics Portfolio](https://github.com/ritik21sr-ux/retail-finance-analytics-portfolio) | How do revenue quality and contribution vary by channel, region and product? | Excel, SQL, Python, Power BI / DAX |
