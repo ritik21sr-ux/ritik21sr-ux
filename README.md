@@ -46,7 +46,7 @@ Click any link to open the exact file.
 ## Experience
 
 - **Financial Analyst, Vijay Associates** (Oct 2024 - Aug 2026): Power BI dashboards with DAX for revenue and cost drivers; monthly expense forecasting automated with Python (pandas); payment-gateway settlement reconciliation against billing data; GL and balance sheet reconciliations within month-end close timelines.
-- **Financial and Accounting Analyst, Spring Ling** (Jan 2024 - Sep 2024): weekly budget vs actual variance analysis; Excel reporting models (XLOOKUP, INDEX-MATCH, PivotTables); monthly MIS packs, executive presentations and vendor reconciliations.
+- **Financial and Accounting Analyst, Spring Link** (Jan 2024 - Sep 2024): weekly budget vs actual variance analysis; Excel reporting models (XLOOKUP, INDEX-MATCH, PivotTables); monthly MIS packs, executive presentations and vendor reconciliations.
 - **Career Development and Upskilling, self-directed** (Sep 2026 - present): SQL, Python (pandas), Power BI (DAX), FP&A modelling and SAP FI basics, each practised in a hands-on finance project.
 
 ## Education and certifications
