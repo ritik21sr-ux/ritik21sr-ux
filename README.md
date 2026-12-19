@@ -19,6 +19,8 @@ Independent work on synthetic or public data. None of it is client or employer w
 | [Zomato vs Swiggy Unit Economics](https://github.com/ritik21sr-ux/food-delivery-unit-economics) | Which delivery business pays for itself, and when could Swiggy break even? | Excel breakeven model, SQL window functions, Python |
 | [Month-End Close and GST Reconciliation](https://github.com/ritik21sr-ux/month-end-close-gst-recon) | Full October close: bank rec, GSTR-2B ITC match, ageing, accruals, trial balance | Excel, SQL controls, Python, QuickBooks import |
 | [RITIK-Financial-Analytics](https://github.com/ritik21sr-ux/RITIK-Financial-Analytics) | FP&A performance analysis (BvA), 13-week cash flow scenarios, AP controls, capital budgeting and more | Excel, Python, SQL, Power BI / DAX |
+| [Month-End Close Automation Agent](https://github.com/ritik21sr-ux/RITIK-Financial-Analytics/tree/main/projects/08-finance-close-agent) | Can a script run the repeat close checks and explain what it did? Bank rec, duplicate payments, variance with a drill-down, Excel pack | Python, SQL, Excel, Power BI / DAX |
+| [Infosys Five-Year Analysis](https://github.com/ritik21sr-ux/RITIK-Financial-Analytics/tree/main/projects/09-infosys-five-year-analysis) | How much of Infosys's growth is the rupee, and why did its valuation fall while profit rose? | Excel, SQL, Python, Power BI / DAX |
 | [Retail Finance Analytics Portfolio](https://github.com/ritik21sr-ux/retail-finance-analytics-portfolio) | How do revenue quality and contribution vary by channel, region and product? | Excel, SQL, Python, Power BI / DAX |
 
 ## Projects by skill
