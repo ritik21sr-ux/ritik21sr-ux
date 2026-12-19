@@ -54,7 +54,6 @@ Click any link to open the exact file.
 - MBA, Finance, Jodhpur National University (2023), CGPA 7.38
 - B.Com, Accounting and Finance, Umeschandra College (2021), CGPA 7.21
 - 30-Day Data Analytics MasterClass, NoviTech R&D (Sep 2026)
-- Mastering Income Tax, Accounts Expert Training Services (Jan 2026)
 - Microsoft Office, Power BI, Tally and Excel certificates, Accounts Expert Training Services (2025)
 
 ## Contact
